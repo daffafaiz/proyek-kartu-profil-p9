@@ -41,6 +41,7 @@ class MainActivity : AppCompatActivity() {
         val btnHapusSimpan = findViewById<Button>(R.id.btnHapusSimpan)
         val btnLihatPengguna = findViewById<Button>(R.id.btnLihatPengguna)
         val btnLihatKutipan = findViewById<Button>(R.id.btnLihatKutipan)
+        val btnFiturPerangkat = findViewById<Button>(R.id.btnFiturPerangkat)
         val tvStatus = findViewById<TextView>(R.id.tvStatus)
 
         // --- Pertemuan 9, Latihan 2: baca kembali data tersimpan. ---
@@ -166,6 +167,12 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, QuoteListActivity::class.java))
         }
 
+        // --- Pertemuan 12, Latihan 2: buka layar fitur perangkat. ---
+        btnFiturPerangkat.setOnClickListener {
+            btnFiturPerangkat.isEnabled = false
+            startActivity(Intent(this, DeviceActivity::class.java))
+        }
+
         // Tekan lama tombol Simpan -> tampilkan petunjuk (dari Pertemuan 6).
         btnSimpan.setOnLongClickListener {
             tvStatus.text = "Tekan biasa tombol Simpan untuk menyimpan & pindah layar"
@@ -177,5 +184,6 @@ class MainActivity : AppCompatActivity() {
         super.onResume()
         findViewById<Button>(R.id.btnLihatPengguna).isEnabled = true
         findViewById<Button>(R.id.btnLihatKutipan).isEnabled = true
+        findViewById<Button>(R.id.btnFiturPerangkat).isEnabled = true
     }
 }

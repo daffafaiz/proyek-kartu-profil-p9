@@ -116,6 +116,16 @@
             android:layout_height="wrap_content"
             android:text="@string/tombol_lihat_kutipan" />
 
+        <!-- BARU di Pertemuan 12: eksplorasi fitur perangkat (notifikasi, kamera, lokasi) -->
+        <Button
+            android:id="@+id/btnFiturPerangkat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/fitur_perangkat"
+            android:textColor="@android:color/white"
+            app:backgroundTint="@color/primary" />
+
         <!-- BARU di Pertemuan 6: teks status / umpan balik di layar -->
         <TextView
             android:id="@+id/tvStatus"

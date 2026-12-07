@@ -32,4 +32,37 @@
     <string name="gagal_kode">Server menjawab dengan kode %1$d</string>
     <string name="tombol_simulasi">Muat ulang (simulasi proses 3 detik)</string>
     <string name="simulasi_berjalan">Simulasi proses lama 3 detik...</string>
+    <!-- TAMBAHAN Pertemuan 12 (Praktikum Latihan 2–5) -->
+    <string name="fitur_perangkat">Fitur Perangkat</string>
+    <string name="judul_fitur">Eksplorasi Fitur Perangkat</string>
+    <string name="subjudul_fitur">Notifikasi lokal, kamera bawaan, dan lokasi terakhir perangkat.</string>
+    <string name="tombol_notifikasi">Tampilkan Notifikasi</string>
+    <string name="tombol_kamera">Ambil Foto</string>
+    <string name="tombol_lokasi">Lihat Lokasi Terakhir</string>
+    <string name="desc_foto_kamera">Foto hasil kamera</string>
+    <string name="status_awal_perangkat">Tekan salah satu tombol untuk menguji fitur perangkat. Penolakan izin tetap aman.</string>
+    <string name="notifikasi_channel_name">Info Kartu Profil</string>
+    <string name="notifikasi_channel_desc">Notifikasi latihan Pertemuan 12 dan kutipan API</string>
+    <string name="notifikasi_title">Kartu Profil</string>
+    <string name="notifikasi_text">Notifikasi latihan Pertemuan 12 berhasil tampil.</string>
+    <string name="notifikasi_terkirim">Notifikasi dikirim. Geser panel dari atas layar untuk melihatnya.</string>
+    <string name="notifikasi_belum_izin">Izin notifikasi ditolak. Aktifkan di Pengaturan &gt; Aplikasi &gt; Kartu Profil &gt; Notifikasi.</string>
+    <string name="lokasi_belum_izin">Izin lokasi ditolak. Aktifkan di Pengaturan &gt; Aplikasi &gt; Kartu Profil &gt; Izin.</string>
+    <string name="gps_mati">GPS/lokasi perangkat mati. Nyalakan Lokasi di pengaturan cepat, lalu coba lagi.</string>
+    <string name="lokasi_belum_tersedia">Lokasi terakhir belum tersedia. Buka aplikasi Peta sebentar sampai titik biru muncul, lalu kembali ke sini.</string>
+    <string name="lokasi_terakhir">Lokasi terakhir: %1$.6f, %2$.6f • akurasi %3$.1f m • %4$s</string>
+    <string name="foto_berhasil">Foto berhasil diambil dan ditampilkan di atas.</string>
+    <string name="foto_dibatalkan">Pengambilan foto dibatalkan.</string>
+    <string name="kamera_tidak_tersedia">Aplikasi kamera tidak tersedia di perangkat ini.</string>
+    <!-- TAMBAHAN Pertemuan 12 (Tugas 3: Integrasi API Kutipan + Notifikasi) -->
+    <string name="judul_tugas3_integrasi">Tugas 3: Notifikasi Kutipan API</string>
+    <string name="subjudul_tugas3_integrasi">Ambil kutipan acak dari REST API DummyJSON dengan coroutine lalu tampilkan sebagai notifikasi HP.</string>
+    <string name="tombol_notifikasi_kutipan_api">Kirim Kutipan Acak API ke Notifikasi</string>
+    <string name="memuat_kutipan_notifikasi">Mengambil kutipan dari server...</string>
+    <string name="notifikasi_kutipan_title">Kutipan Hari Ini — %1$s</string>
+    <string name="notifikasi_kutipan_title_profil">Kutipan untuk %1$s — %2$s</string>
+    <string name="notifikasi_kutipan_terkirim">Kutipan dari %1$s dikirim ke notifikasi:\n\u201C%2$s\u201D</string>
+    <string name="kutipan_dimuat_interaktif">10 kutipan dimuat • Ketuk baris kutipan untuk mengirimnya ke notifikasi</string>
+    <string name="aksi_kirim_notifikasi">Ketuk untuk kirim ke notifikasi</string>
+    <string name="label_kutipan_dari_notifikasi">Kutipan dari Notifikasi</string>
 </resources>

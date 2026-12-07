@@ -23,6 +23,50 @@
         android:layout_marginTop="8dp"
         android:textColor="@color/text_muted" />
 
+    <!-- Pertemuan 12, Tugas 3: ambil kutipan acak dari API & kirim ke notifikasi. -->
+    <Button
+        android:id="@+id/btnNotifikasiKutipan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/tombol_notifikasi_kutipan_api" />
+
+    <!-- Tampil otomatis saat layar dibuka dari ketukan notifikasi kutipan. -->
+    <LinearLayout
+        android:id="@+id/layoutKutipanNotif"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_kutipan_dari_notifikasi"
+            android:textColor="@color/primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvIsiKutipanNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvPenulisKutipanNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
     <ProgressBar
         android:id="@+id/progressBar"
         android:layout_width="wrap_content"

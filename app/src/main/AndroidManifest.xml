@@ -5,6 +5,19 @@
          Letaknya di luar tag <application>. -->
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- Pertemuan 12, Latihan 1: izin notifikasi (Android 13+) & lokasi,
+         serta deklarasi fitur perangkat opsional (required="false"). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -30,8 +43,18 @@
 
         <!-- Pertemuan 10: daftar pengguna (JSONPlaceholder) dan daftar
              kutipan (API pilihan sendiri). -->
-        <activity android:name=".UserListActivity" />
-        <activity android:name=".QuoteListActivity" />
+        <activity
+            android:name=".UserListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".QuoteListActivity"
+            android:exported="false" />
+
+        <!-- Pertemuan 12, Latihan 2: layar eksplorasi fitur perangkat
+             (notifikasi lokal, kamera bawaan, lokasi terakhir). -->
+        <activity
+            android:name=".DeviceActivity"
+            android:exported="false" />
 
     </application>
 
